@@ -64,5 +64,107 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Inmigreat Public Data API & MCP server is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://inmigreat.com
+Inmigreat Public Data API & MCP server provides free, read‑only public data on U.S. immigration, including USCIS filings, EOIR immigration court decisions, and Federal Register notices. All data is available under a CC BY 4.0 license without requiring an API key. The service offers an OpenAPI 3.1 specification at https://data.inmigreat.com/openapi.json with a base URL of https://data.inmigreat.com/v1/, and a streamable MCP server at https://mcp.inmigreat.com/mcp for bulk data access.
+
+**Areas:** Immigration · Data · PublicAPI · OpenData · CC-BY
+
+## Inmigreat Public Data API & MCP server on APIs.io
+
+Everything profiled for Inmigreat Public Data API & MCP server is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inmigreat-com/](https://apis.io/providers/inmigreat-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Inmigreat Public Data API](https://apis.io/apis/inmigreat-com/inmigreat-public-data-api/) — Read‑only public data on U.S. immigration, provided free under CC BY 4.0.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Inmigreat Public Data API & MCP server Agentic Access](https://apis.io/agentic-access/inmigreat-com/inmigreat-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inmigreat Public Data API & MCP server API Rules](https://apis.io/rules/inmigreat-com/inmigreat-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Inmigreat Public Data API & MCP server Domain Security](https://apis.io/security/inmigreat-com/inmigreat-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://inmigreat.com)
+- [Documentation](https://www.inmigreat.com/en/developers/)
+- [API reference](https://data.inmigreat.com/openapi.json)
+- [Sign up](https://community.inmigreat.com/signup?next=%2F)
+- [Terms of service](https://inmigreat.com/terminos)
+- [Privacy policy](https://inmigreat.com/privacidad)
+
+## API Evangelist rating
+
+**Kin Score 25.5** — emerging · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 27.7 |
+
+**Agent readiness 9.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inmigreat-com/](https://apis.io/providers/inmigreat-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Inmigreat Public Data API & MCP server: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/inmigreat-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
