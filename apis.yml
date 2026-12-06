@@ -1,0 +1,30 @@
+aid: inmigreat-com
+name: Inmigreat Public Data API & MCP server
+description: 'Inmigreat Public Data API & MCP server is a company surfaced via the API Evangelist harvest
+  backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/inmigreat-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://inmigreat.com
+- type: Documentation
+  url: https://www.inmigreat.com/en/developers/
+x-submission-notes: 'Free, read-only public data on U.S. immigration (USCIS, EOIR immigration courts,
+  Federal Register), no API key, data under CC BY 4.0. - OpenAPI 3.1: https://data.inmigreat.com/openapi.json
+  (base https://data.inmigreat.com/v1/) - MCP server (Streamable HTTP, no auth): https://mcp.inmigreat.com/mcp
+  - '
+x-submission-probe: 2026-12-06 root 200 309671, invented path 404, docs 200
